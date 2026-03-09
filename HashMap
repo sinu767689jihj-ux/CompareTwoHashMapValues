@@ -1,0 +1,19 @@
+import java.util.HashMap;
+public class ComparingTwoHashMapValues{
+    public static void compareHashMaps(HashMap<Integer,Integer> hm1){
+        hm1.put(2,129);
+        hm1.put(3,129);
+        //System.out.println(hm1.get(2));
+        //System.out.println(hm1.get(3));
+        System.out.println(hm1.get(2));
+        System.out.println(hm1.get(3));
+        int a=hm1.get(2);
+        int b=hm1.get(3);
+        System.out.println(a==b);
+    }
+    public static void main(String[] args)
+    {
+        HashMap<Integer,Integer> hm1=new HashMap<>();
+        compareHashMaps(hm1);
+    }
+}
